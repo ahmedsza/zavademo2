@@ -1,0 +1,1 @@
+Generate a comprehensive Jupyter notebook based off the data in @sampledata.csv. Remember to pip install all required packages at the beginning and setup a virtual python environment based off Python 3.13

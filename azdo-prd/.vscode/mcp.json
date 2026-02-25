@@ -1,0 +1,15 @@
+{
+	"servers": {
+		"microsoft/azure-devops-mcp": {
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"-y",
+				"@azure-devops/mcp@latest",
+				"ahmedsmcaps"
+			]
+		},
+		
+	},
+	
+}

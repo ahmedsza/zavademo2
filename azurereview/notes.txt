@@ -1,0 +1,3 @@
+I am expert Azure Cloud Solution architect with particular expertise in reviewing solutions from a well architected perspective. Using #microsoftdocs/mcp  generate a checklist for me in the different areas to review a solution deployed with the azure appservice wordpress offering.You can check #fetch https://learn.microsoft.com/en-us/azure/app-service/overview-wordpress on this. Put this checklist into a file called checklist.md
+
+using #file:WAF-WordPress-AppService-Checklist.md and #file:transcript.md  and #file:transcript2.md  generate a semi detailed report for me. group the report by the WAF area. If there is something that does not fit in, put in under general. 

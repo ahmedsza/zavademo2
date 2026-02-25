@@ -1,0 +1,51 @@
+Year,Quarter,Category,Amount,Location
+2024,Q1,Electronics,45231,New York
+2024,Q1,Clothing,32101,Los Angeles
+2024,Q1,Home & Garden,28500,Chicago
+2024,Q1,Sports,19800,Houston
+2024,Q1,Books,15600,Phoenix
+2024,Q2,Electronics,52341,New York
+2024,Q2,Food & Beverage,38901,Los Angeles
+2024,Q2,Clothing,41200,Chicago
+2024,Q2,Toys,22501,Houston
+2024,Q2,Health,31200,Phoenix
+2024,Q3,Electronics,48900,New York
+2024,Q3,Automotive,55600,Los Angeles
+2024,Q3,Home & Garden,33401,Chicago
+2024,Q3,Sports,26700,Houston
+2024,Q3,Books,18301,Phoenix
+2024,Q4,Electronics,61500,New York
+2024,Q4,Clothing,47801,Los Angeles
+2024,Q4,Food & Beverage,42100,Chicago
+2024,Q4,Toys,35600,Houston
+2024,Q4,Health,38901,Phoenix
+2025,Q1,Electronics,58701,New York
+2025,Q1,Home & Garden,36200,Los Angeles
+2025,Q1,Sports,29400,Chicago
+2025,Q1,Automotive,62300,Houston
+2025,Q1,Books,21500,Phoenix
+2025,Q1,Clothing,44500,New York
+2025,Q1,Food & Beverage,35200,Los Angeles
+2025,Q1,Toys,27800,Chicago
+2025,Q1,Health,33600,Houston
+2025,Q1,General,18900,Phoenix
+2025,Q2,Electronics,64200,New York
+2025,Q2,Clothing,51900,Los Angeles
+2025,Q2,Food & Beverage,45600,Chicago
+2025,Q2,Toys,38200,Houston
+2025,Q2,Health,42700,Phoenix
+2025,Q2,Home & Garden,39800,New York
+2025,Q2,Sports,31200,Los Angeles
+2025,Q2,Books,24300,Chicago
+2025,Q2,Automotive,58400,Houston
+2025,Q2,General,21600,Phoenix
+2025,Q3,Electronics,55300,New York
+2025,Q3,Clothing,48200,Los Angeles
+2025,Q3,Home & Garden,36900,Chicago
+2025,Q3,Sports,28600,Houston
+2025,Q3,Books,22100,Phoenix
+2025,Q3,Food & Beverage,41800,New York
+2025,Q3,Toys,33400,Los Angeles
+2025,Q3,Health,39700,Chicago
+2025,Q3,Automotive,60200,Houston
+2025,Q3,General,23400,Phoenix

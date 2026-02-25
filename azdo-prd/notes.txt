@@ -1,0 +1,21 @@
+## Initial Product Requirements Document (PRD)
+
+I want to create an app where I can track interns doing menial tasks like washing cars, getting coffee, cleaning shoes. Employees can request these items and interns must log what they have done. Employees can rate this on a scale of 1 to 5, and optionally provide a tip. This will be a web based app. Please generate a prd.The system uses custom database-backed authentication and supports ad-hoc dispatching of tasks to available interns.
+
+## Create Mermaid Diagrams
+create appropriate mermaid diagrams based off the prd. Embed these mermaid diagrams in a file called diagrams.md.
+
+
+
+## Validate azure devops connection
+What projects do I have in azure devops. 
+
+
+## Create Epics, User Stories, Tasks and Test Cases
+You are a product manager responsible for defining features, use stories and test cases  create the relevant epics, user stories, tasks and test cases. Put this in a file called breakdown.md
+
+## create it in azure devops project
+
+create the epic 1 and user story 1.1 with associated tasks and test cases. Use ghcpdemo project in Azure DevOps for this. Provide a link to the epic in Azure DevOps.
+
+

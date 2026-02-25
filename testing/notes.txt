@@ -1,0 +1,9 @@
+/playwright-cli I am documentation writer that needs to provide information for end users on how to use the above site.  using previous run including screenshots,  generate a markdown file that I can use for end user documentation. 
+
+npx skills add https://github.com/microsoft/playwright-cli --skill playwright-cli
+
+/playwright-cli review https://personal.nedbank.co.za/home.html. Focus only on  private and promotions. Take screenshots for all successful and failing cases. 
+there are 2 other scenarios  
+1) i am automated tester and need to generate automated ui tests. 
+2) I am documentation writer that needs to provide information for end users on how to use the site.  generate a markdown file that I can use for end user documentation. #
+run everything so I can see aka in headed mode
